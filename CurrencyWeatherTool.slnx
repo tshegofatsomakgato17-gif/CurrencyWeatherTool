@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CurrencyWeatherTool.Tests/CurrencyWeatherTool.Tests.csproj" />
+  <Project Path="CurrencyWeatherTool/CurrencyWeatherTool.csproj" />
+</Solution>
